@@ -1,0 +1,84 @@
+Development Roadmap
+Phase 1
+
+Project Setup
+
+PHP project
+Composer
+PostgreSQL connection
+Router
+.env
+
+Phase 2
+
+Database
+
+All migrations
+Schema
+Indexes
+Seed system
+Phase 3
+
+Auth System
+
+Basic Auth
+Roles
+Middleware
+Phase 4
+
+Core Entities
+
+Branches
+Services
+Staff
+Customers
+Phase 5
+
+Appointment System
+
+Booking
+Cancel
+Reschedule
+Slot validation
+Phase 6
+
+File Upload System
+
+Customer ID upload
+Attachment upload
+File retrieval
+Phase 7
+
+Audit Logs
+
+Logging service
+CSV export
+Branch filtering
+Phase 8
+
+Soft Delete System
+
+Soft delete slots
+Retention config
+Cleanup script
+Phase 9
+
+Bonus Feature
+
+Pagination
+Search
+Phase 10
+
+Documentation
+
+README
+Postman collection
+Setup guide
+13. GitHub Structure
+main
+│
+├── migrations
+├── seed
+├── src
+├── routes
+└── docs
